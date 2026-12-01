@@ -2,11 +2,11 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 import { supabase } from "./supabase";
 
 export const GEMINI_MODELS = [
-    'gemini-3.8-flash',
-    'gemini-3.5-flash-lite',
-    'gemini-3-flash-preview',
-    'gemini-3-pro-preview',
-    'gemini-flash-latest',
+    // 'gemini-3.8-flash',
+    // 'gemini-3.5-flash-lite',
+    // 'gemini-3-flash-preview',
+    // 'gemini-3-pro-preview',
+    // 'gemini-flash-latest',
     'gemini-flash-lite-latest',
 ];
 
